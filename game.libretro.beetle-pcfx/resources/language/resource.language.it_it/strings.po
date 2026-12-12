@@ -27,47 +27,47 @@ msgstr "Beetle PC-FX è una porting dell'emulatore del sistema di videogiochi Me
 
 msgctxt "#30001"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Cache immagine CD (riavvio richiesto)"
+msgstr "Cache Immagine CD (Riavvio Richiesto)"
 
 msgctxt "#30002"
 msgid "High Dotclock Width (Restart Required)"
-msgstr "Larghezza Dotclock alta (riavvio richiesto)"
+msgstr "Alta Larghezza Dotclock (RiavvioRichiesto)"
 
 msgctxt "#30003"
 msgid "Suppress Channel Reset Clicks (Restart Required)"
-msgstr "Sopprimi i clic di reset dei canali (riavvio richiesto)"
+msgstr "Sopprimi I Clic Di Ripristino Dei Canali (Riavvio Richiesto)"
 
 msgctxt "#30004"
 msgid "Emulate Buggy Codec (Restart Required)"
-msgstr "Emula codec difettoso (riavvio richiesto)"
+msgstr "Emula Codec Buggato (Riavvio Richiesto)"
 
 msgctxt "#30005"
 msgid "Sound Quality (Restart Required)"
-msgstr "Qualità del suono (riavvio richiesto)"
+msgstr "Qualità Del Suono (Riavvio Richiesto)"
 
 msgctxt "#30006"
 msgid "Chroma Channel Bilinear Interpolation  (Restart Required)"
-msgstr "Interpolazione bilineare del canale croma (riavvio richiesto)"
+msgstr "Interpolazione Bilineare Canale Croma (Riavvio Richiesto)"
 
 msgctxt "#30007"
 msgid "No Sprite Limit (Restart Required)"
-msgstr "Nessun limite di sprite (riavvio richiesto)"
+msgstr "Nessun Limite Di Sprite (Riavvio Richiesto)"
 
 msgctxt "#30008"
 msgid "Initial Scanline"
-msgstr "Scanline iniziale"
+msgstr "Scanline Iniziale"
 
 msgctxt "#30009"
 msgid "Last Scanline"
-msgstr "Ultima scanline"
+msgstr "Ultima Scanline"
 
 msgctxt "#30010"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilità del mouse"
+msgstr "Sensibilità Mouse"
 
 msgctxt "#30011"
 msgid "Load the complete image into memory at startup. Can potentially decrease loading times at the cost of an increased startup time."
-msgstr "Carica l'immagine completa in memoria all'avvio. Può ridurre i tempi di caricamento, a costo di un tempo di avvio maggiore."
+msgstr "Carica l'immagine completa in memoria all'avvio. Può potenzialmente diminuire i tempi di caricamento al costo di un aumento del tempo di avvio."
 
 msgctxt "#30012"
 msgid "Emulated width for 7.16 MHz dot-clock mode. Lower values are faster, but will cause some degree of pixel distortion."
@@ -75,11 +75,11 @@ msgstr "Larghezza emulata per la modalità dot-clock 7.16 MHz. Valori inferiori 
 
 msgctxt "#30013"
 msgid "Hack to suppress audio clicks caused by forced channel resets."
-msgstr "Hack per sopprimere i clic audio causati dai reset forzati dei canali."
+msgstr "Hack per sopprimere clic audio causati da riavvio del canale forzato."
 
 msgctxt "#30014"
 msgid "Hack that emulates a buggy ADPCM encoder used for some games' ADPCM."
-msgstr "Hack che emula un codificatore ADPCM difettoso usato per l'ADPCM di alcuni giochi."
+msgstr "Hack che emula un codificatore ADPCM buggy utilizzato per l'ADPCM di alcuni giochi."
 
 msgctxt "#30015"
 msgid "Higher values correspond to a better signal-to-noise ratio and better preservation of higher frequencies ('brightness'), at the cost of increased computational complexity and a negligible increase in latency."
@@ -91,7 +91,7 @@ msgstr "Abilita l'interpolazione bilineare sul canale cromatico dell'uscita RAIN
 
 msgctxt "#30017"
 msgid "Remove 16-sprites-per-scanline hardware limit. WARNING: May cause graphics glitching on some games."
-msgstr "Rimuove il limite hardware di 16 sprite per scanline. ATTENZIONE: può causare problemi grafici in alcuni giochi."
+msgstr "Rimuovere 16-sprites-per-scanline limite hardware. ATTENZIONE: Può causare problemi grafici su alcuni giochi."
 
 msgctxt "#30018"
 msgid "First rendered scanline. Higher values will crop the top of the image."
@@ -99,7 +99,7 @@ msgstr "Prima scanline renderizzata. Valori più alti ritaglieranno la parte sup
 
 msgctxt "#30019"
 msgid "4 (Default)"
-msgstr "4 (predefinito)"
+msgstr "4 (Predefinito)"
 
 msgctxt "#30020"
 msgid "Last rendered scanline. Lower values will crop the bottom of the image."
@@ -107,7 +107,7 @@ msgstr "Ultima scanline renderizzata. I valori più bassi ritaglieranno la parte
 
 msgctxt "#30021"
 msgid "235 (Default)"
-msgstr "235 (predefinito)"
+msgstr "235 (Predefinito)"
 
 msgctxt "#30022"
 msgid "Configure the sensitivity of the 'PCFX Mouse' device type. Higher values will make the mouse cursor move faster."

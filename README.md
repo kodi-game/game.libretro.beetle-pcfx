@@ -6,7 +6,7 @@ Beetle PC-FX is a port of the Mednafen PC-FX video game system emulator for the 
 
 ### License
 
-GPLv2
+GPL-2.0-or-later
 
 ### Icon
 
