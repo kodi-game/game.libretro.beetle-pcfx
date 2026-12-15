@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pcfx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2024-12-27 21:46+0000\n"
-"Last-Translator: José Antonio Alvarado <jalvarado0.eses@gmail.com>\n"
+"PO-Revision-Date: 2026-12-15 11:51+0000\n"
+"Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pcfx/es_es/>\n"
 "Language: es_es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Weblate 5.9.2\n"
+"X-Generator: Weblate 2026.12.2\n"
 
 msgctxt "Addon Summary"
 msgid "NEC - PC-FX (Beetle PC-FX)"
@@ -23,11 +23,11 @@ msgstr "NEC - PC-FX (Beetle PC-FX)"
 
 msgctxt "Addon Description"
 msgid "Beetle PC-FX is a port of the Mednafen PC-FX video game system emulator for the NEC PC-FX."
-msgstr "Beetle PC-FX es una adaptación del emulador del sistema de videojuegos Mednafen PC-FX para NEC PC-FX."
+msgstr "Beetle PC-FX es una adaptación del emulador de Mednafen para el sistema de videojuegos NEC PC-FX."
 
 msgctxt "#30001"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Cachear imagen de CD (es necesario reiniciar)"
+msgstr "Caché de imagen de CD (es necesario reiniciar)"
 
 msgctxt "#30002"
 msgid "High Dotclock Width (Restart Required)"
@@ -71,7 +71,7 @@ msgstr "Carga la imagen de CD entera en la memoria al arrancar. Podría reducir 
 
 msgctxt "#30012"
 msgid "Emulated width for 7.16 MHz dot-clock mode. Lower values are faster, but will cause some degree of pixel distortion."
-msgstr "Indica el ancho emulado para el modo de frecuencia de vídeo a 7,16 MHz. Un valor inferior es más rápido, pero producirá cierta distorsión en los píxeles."
+msgstr "Indica el ancho emulado para el modo de frecuencia de vídeo a 7,16 MHz. Un valor inferior es más rápido, pero producirá cierta distorsión en los píxeles."
 
 msgctxt "#30013"
 msgid "Hack to suppress audio clicks caused by forced channel resets."
@@ -83,7 +83,7 @@ msgstr "Un arreglo que emula un codificador de ADPCM defectuoso que utilizan alg
 
 msgctxt "#30015"
 msgid "Higher values correspond to a better signal-to-noise ratio and better preservation of higher frequencies ('brightness'), at the cost of increased computational complexity and a negligible increase in latency."
-msgstr "Un valor alto producirá una mejor relación señal/ruido y preservará mejor las frecuencias agudas («más claridad») a costa de provocar una mayor complejidad computacional y aumentar muy levemente la latencia."
+msgstr "Un valor alto producirá una mejor relación señal/ruido y preservará mejor las frecuencias agudas (más claridad) a costa de provocar una mayor complejidad computacional y aumentar muy levemente la latencia."
 
 msgctxt "#30016"
 msgid "Enable bilinear interpolation on the chroma channel of RAINBOW YUV output. May cause graphical glitches with some games."
@@ -95,7 +95,7 @@ msgstr "Elimina el límite de 16 sprites por línea de barrido que tenía el har
 
 msgctxt "#30018"
 msgid "First rendered scanline. Higher values will crop the top of the image."
-msgstr "Indica la primera línea de barrido que se renderizará. Un valor muy alto recortará la parte superior de la imagen."
+msgstr "Indica la primera línea de barrido que se renderizará. Un valor más alto recortará la parte superior de la imagen."
 
 msgctxt "#30019"
 msgid "4 (Default)"
@@ -103,7 +103,7 @@ msgstr "4 (por defecto)"
 
 msgctxt "#30020"
 msgid "Last rendered scanline. Lower values will crop the bottom of the image."
-msgstr "Indica la última línea de barrido que se renderizará. Un valor muy bajo recortará la parte inferior de la imagen."
+msgstr "Indica la última línea de barrido que se renderizará. Un valor más bajo recortará la parte inferior de la imagen."
 
 msgctxt "#30021"
 msgid "235 (Default)"
@@ -111,291 +111,291 @@ msgstr "235 (por defecto)"
 
 msgctxt "#30022"
 msgid "Configure the sensitivity of the 'PCFX Mouse' device type. Higher values will make the mouse cursor move faster."
-msgstr "Configura la sensibilidad del dispositivo «PCFX Mouse». Un valor elevado hará que el cursor del ratón se mueva más rápido."
+msgstr "Configura la sensibilidad del dispositivo 'PCFX Mouse'. Un valor elevado hará que el cursor del ratón se mueva más rápido."
 
 msgctxt "#30023"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30024"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30025"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30026"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30027"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30028"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30029"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30030"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30031"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30032"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30033"
 msgid "11"
-msgstr ""
+msgstr "11"
 
 msgctxt "#30034"
 msgid "12"
-msgstr ""
+msgstr "12"
 
 msgctxt "#30035"
 msgid "13"
-msgstr ""
+msgstr "13"
 
 msgctxt "#30036"
 msgid "14"
-msgstr ""
+msgstr "14"
 
 msgctxt "#30037"
 msgid "15"
-msgstr ""
+msgstr "15"
 
 msgctxt "#30038"
 msgid "16"
-msgstr ""
+msgstr "16"
 
 msgctxt "#30039"
 msgid "17"
-msgstr ""
+msgstr "17"
 
 msgctxt "#30040"
 msgid "18"
-msgstr ""
+msgstr "18"
 
 msgctxt "#30041"
 msgid "19"
-msgstr ""
+msgstr "19"
 
 msgctxt "#30042"
 msgid "20"
-msgstr ""
+msgstr "20"
 
 msgctxt "#30043"
 msgid "21"
-msgstr ""
+msgstr "21"
 
 msgctxt "#30044"
 msgid "22"
-msgstr ""
+msgstr "22"
 
 msgctxt "#30045"
 msgid "23"
-msgstr ""
+msgstr "23"
 
 msgctxt "#30046"
 msgid "24"
-msgstr ""
+msgstr "24"
 
 msgctxt "#30047"
 msgid "25"
-msgstr ""
+msgstr "25"
 
 msgctxt "#30048"
 msgid "26"
-msgstr ""
+msgstr "26"
 
 msgctxt "#30049"
 msgid "27"
-msgstr ""
+msgstr "27"
 
 msgctxt "#30050"
 msgid "28"
-msgstr ""
+msgstr "28"
 
 msgctxt "#30051"
 msgid "29"
-msgstr ""
+msgstr "29"
 
 msgctxt "#30052"
 msgid "30"
-msgstr ""
+msgstr "30"
 
 msgctxt "#30053"
 msgid "31"
-msgstr ""
+msgstr "31"
 
 msgctxt "#30054"
 msgid "32"
-msgstr ""
+msgstr "32"
 
 msgctxt "#30055"
 msgid "33"
-msgstr ""
+msgstr "33"
 
 msgctxt "#30056"
 msgid "34"
-msgstr ""
+msgstr "34"
 
 msgctxt "#30057"
 msgid "35"
-msgstr ""
+msgstr "35"
 
 msgctxt "#30058"
 msgid "36"
-msgstr ""
+msgstr "36"
 
 msgctxt "#30059"
 msgid "37"
-msgstr ""
+msgstr "37"
 
 msgctxt "#30060"
 msgid "38"
-msgstr ""
+msgstr "38"
 
 msgctxt "#30061"
 msgid "39"
-msgstr ""
+msgstr "39"
 
 msgctxt "#30062"
 msgid "40"
-msgstr ""
+msgstr "40"
 
 msgctxt "#30063"
 msgid "208"
-msgstr ""
+msgstr "208"
 
 msgctxt "#30064"
 msgid "209"
-msgstr ""
+msgstr "209"
 
 msgctxt "#30065"
 msgid "210"
-msgstr ""
+msgstr "210"
 
 msgctxt "#30066"
 msgid "211"
-msgstr ""
+msgstr "211"
 
 msgctxt "#30067"
 msgid "212"
-msgstr ""
+msgstr "212"
 
 msgctxt "#30068"
 msgid "213"
-msgstr ""
+msgstr "213"
 
 msgctxt "#30069"
 msgid "214"
-msgstr ""
+msgstr "214"
 
 msgctxt "#30070"
 msgid "215"
-msgstr ""
+msgstr "215"
 
 msgctxt "#30071"
 msgid "216"
-msgstr ""
+msgstr "216"
 
 msgctxt "#30072"
 msgid "217"
-msgstr ""
+msgstr "217"
 
 msgctxt "#30073"
 msgid "218"
-msgstr ""
+msgstr "218"
 
 msgctxt "#30074"
 msgid "219"
-msgstr ""
+msgstr "219"
 
 msgctxt "#30075"
 msgid "220"
-msgstr ""
+msgstr "220"
 
 msgctxt "#30076"
 msgid "221"
-msgstr ""
+msgstr "221"
 
 msgctxt "#30077"
 msgid "222"
-msgstr ""
+msgstr "222"
 
 msgctxt "#30078"
 msgid "223"
-msgstr ""
+msgstr "223"
 
 msgctxt "#30079"
 msgid "224"
-msgstr ""
+msgstr "224"
 
 msgctxt "#30080"
 msgid "225"
-msgstr ""
+msgstr "225"
 
 msgctxt "#30081"
 msgid "226"
-msgstr ""
+msgstr "226"
 
 msgctxt "#30082"
 msgid "227"
-msgstr ""
+msgstr "227"
 
 msgctxt "#30083"
 msgid "228"
-msgstr ""
+msgstr "228"
 
 msgctxt "#30084"
 msgid "229"
-msgstr ""
+msgstr "229"
 
 msgctxt "#30085"
 msgid "230"
-msgstr ""
+msgstr "230"
 
 msgctxt "#30086"
 msgid "231"
-msgstr ""
+msgstr "231"
 
 msgctxt "#30087"
 msgid "232"
-msgstr ""
+msgstr "232"
 
 msgctxt "#30088"
 msgid "233"
-msgstr ""
+msgstr "233"
 
 msgctxt "#30089"
 msgid "234"
-msgstr ""
+msgstr "234"
 
 msgctxt "#30090"
 msgid "236"
-msgstr ""
+msgstr "236"
 
 msgctxt "#30091"
 msgid "237"
-msgstr ""
+msgstr "237"
 
 msgctxt "#30092"
 msgid "238"
-msgstr ""
+msgstr "238"
 
 msgctxt "#30093"
 msgid "239"
-msgstr ""
+msgstr "239"
 
 #~ msgctxt "#30000"
 #~ msgid "Settings"
