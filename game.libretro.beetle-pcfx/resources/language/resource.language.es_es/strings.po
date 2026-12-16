@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pcfx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-15 11:51+0000\n"
+"PO-Revision-Date: 2026-12-16 21:22+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pcfx/es_es/>\n"
 "Language: es_es\n"
@@ -27,43 +27,43 @@ msgstr "Beetle PC-FX es una adaptación del emulador de Mednafen para el sistema
 
 msgctxt "#30001"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Caché de imagen de CD (es necesario reiniciar)"
+msgstr "Caché de Imagen de CD (Es Necesario Reiniciar)"
 
 msgctxt "#30002"
 msgid "High Dotclock Width (Restart Required)"
-msgstr "Ancho al acelerar la frecuencia de vídeo (es necesario reiniciar)"
+msgstr "Ancho al Acelerar la Frecuencia de Vídeo (Es Necesario Reiniciar)"
 
 msgctxt "#30003"
 msgid "Suppress Channel Reset Clicks (Restart Required)"
-msgstr "Suprimir chasquidos al reiniciar los canales (es necesario reiniciar)"
+msgstr "Suprimir Chasquidos al Reiniciar los Canales (Es Necesario Reiniciar)"
 
 msgctxt "#30004"
 msgid "Emulate Buggy Codec (Restart Required)"
-msgstr "Emular códec defectuoso (es necesario reiniciar)"
+msgstr "Emular Códec Defectuoso (Es Necesario Reiniciar)"
 
 msgctxt "#30005"
 msgid "Sound Quality (Restart Required)"
-msgstr "Calidad del sonido (es necesario reiniciar)"
+msgstr "Calidad del Sonido (Es Necesario Reiniciar)"
 
 msgctxt "#30006"
 msgid "Chroma Channel Bilinear Interpolation  (Restart Required)"
-msgstr "Interpolación bilineal de los canales de croma (es necesario reiniciar)"
+msgstr "Interpolación Bilineal de los Canales de Croma (Es Necesario Reiniciar)"
 
 msgctxt "#30007"
 msgid "No Sprite Limit (Restart Required)"
-msgstr "Desactivar límite de sprites (es necesario reiniciar)"
+msgstr "Desactivar Límite de Sprites (Es Necesario Reiniciar)"
 
 msgctxt "#30008"
 msgid "Initial Scanline"
-msgstr "Línea de barrido inicial"
+msgstr "Línea de Barrido Inicial"
 
 msgctxt "#30009"
 msgid "Last Scanline"
-msgstr "Línea de barrido final"
+msgstr "Línea de Barrido Final"
 
 msgctxt "#30010"
 msgid "Mouse Sensitivity"
-msgstr "Sensibilidad del ratón"
+msgstr "Sensibilidad del Ratón"
 
 msgctxt "#30011"
 msgid "Load the complete image into memory at startup. Can potentially decrease loading times at the cost of an increased startup time."
@@ -71,7 +71,7 @@ msgstr "Carga la imagen de CD entera en la memoria al arrancar. Podría reducir 
 
 msgctxt "#30012"
 msgid "Emulated width for 7.16 MHz dot-clock mode. Lower values are faster, but will cause some degree of pixel distortion."
-msgstr "Indica el ancho emulado para el modo de frecuencia de vídeo a 7,16 MHz. Un valor inferior es más rápido, pero producirá cierta distorsión en los píxeles."
+msgstr "Indica el ancho emulado para el modo de frecuencia de vídeo a 7.16 MHz. Un valor inferior es más rápido, pero producirá cierta distorsión en los píxeles."
 
 msgctxt "#30013"
 msgid "Hack to suppress audio clicks caused by forced channel resets."
@@ -83,7 +83,7 @@ msgstr "Un arreglo que emula un codificador de ADPCM defectuoso que utilizan alg
 
 msgctxt "#30015"
 msgid "Higher values correspond to a better signal-to-noise ratio and better preservation of higher frequencies ('brightness'), at the cost of increased computational complexity and a negligible increase in latency."
-msgstr "Un valor alto producirá una mejor relación señal/ruido y preservará mejor las frecuencias agudas (más claridad) a costa de provocar una mayor complejidad computacional y aumentar muy levemente la latencia."
+msgstr "Un valor alto producirá una mejor relación señal/ruido y preservará mejor las frecuencias agudas ('más claridad') a costa de provocar una mayor complejidad computacional y aumentar muy levemente la latencia."
 
 msgctxt "#30016"
 msgid "Enable bilinear interpolation on the chroma channel of RAINBOW YUV output. May cause graphical glitches with some games."
@@ -99,7 +99,7 @@ msgstr "Indica la primera línea de barrido que se renderizará. Un valor más a
 
 msgctxt "#30019"
 msgid "4 (Default)"
-msgstr "4 (por defecto)"
+msgstr "4 (Por defecto)"
 
 msgctxt "#30020"
 msgid "Last rendered scanline. Lower values will crop the bottom of the image."
@@ -107,7 +107,7 @@ msgstr "Indica la última línea de barrido que se renderizará. Un valor más b
 
 msgctxt "#30021"
 msgid "235 (Default)"
-msgstr "235 (por defecto)"
+msgstr "235 (Por defecto)"
 
 msgctxt "#30022"
 msgid "Configure the sensitivity of the 'PCFX Mouse' device type. Higher values will make the mouse cursor move faster."
