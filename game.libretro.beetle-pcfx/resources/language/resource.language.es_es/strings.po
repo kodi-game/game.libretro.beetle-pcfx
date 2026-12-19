@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.beetle-pcfx\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 21:22+0000\n"
+"PO-Revision-Date: 2026-12-19 09:57+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-beetle-pcfx/es_es/>\n"
 "Language: es_es\n"
@@ -27,31 +27,31 @@ msgstr "Beetle PC-FX es una adaptación del emulador de Mednafen para el sistema
 
 msgctxt "#30001"
 msgid "CD Image Cache (Restart Required)"
-msgstr "Caché de Imagen de CD (Es Necesario Reiniciar)"
+msgstr "Caché de Imagen de CD (Requiere Reiniciar)"
 
 msgctxt "#30002"
 msgid "High Dotclock Width (Restart Required)"
-msgstr "Ancho al Acelerar la Frecuencia de Vídeo (Es Necesario Reiniciar)"
+msgstr "Ancho al Acelerar la Frecuencia de Vídeo (Requiere Reiniciar)"
 
 msgctxt "#30003"
 msgid "Suppress Channel Reset Clicks (Restart Required)"
-msgstr "Suprimir Chasquidos al Reiniciar los Canales (Es Necesario Reiniciar)"
+msgstr "Suprimir Chasquidos al Reiniciar los Canales (Requiere Reiniciar)"
 
 msgctxt "#30004"
 msgid "Emulate Buggy Codec (Restart Required)"
-msgstr "Emular Códec Defectuoso (Es Necesario Reiniciar)"
+msgstr "Emular Códec Defectuoso (Requiere Reiniciar)"
 
 msgctxt "#30005"
 msgid "Sound Quality (Restart Required)"
-msgstr "Calidad del Sonido (Es Necesario Reiniciar)"
+msgstr "Calidad del Sonido (Requiere Reiniciar)"
 
 msgctxt "#30006"
 msgid "Chroma Channel Bilinear Interpolation  (Restart Required)"
-msgstr "Interpolación Bilineal de los Canales de Croma (Es Necesario Reiniciar)"
+msgstr "Interpolación Bilineal de los Canales de Croma (Requiere Reiniciar)"
 
 msgctxt "#30007"
 msgid "No Sprite Limit (Restart Required)"
-msgstr "Desactivar Límite de Sprites (Es Necesario Reiniciar)"
+msgstr "Desactivar Límite de Sprites (Requiere Reiniciar)"
 
 msgctxt "#30008"
 msgid "Initial Scanline"
